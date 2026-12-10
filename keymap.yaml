@@ -32,11 +32,11 @@ layers:
   - .>
   - /?
   - ''
-  - base dance
+  - {t: 🔇, h: ctrl2}
   - {t: ↹, h: number}
   - {t: ␣, h: function}
-  - {t: 半/全, h: other}
-  - {t: あ/ア, h: mouse0}
+  - {t: 半/全, h: ctrl1}
+  - {t: ⇧↹, h: ctrl1}
   - {t: ⏎, h: function}
   - {t: ⇧↹, h: number}
   - ''
@@ -211,20 +211,20 @@ layers:
   - 3#
   - 4$
   - 5%
-  - ←⌘
-  - ⌘ ↓
-  - ↑ ⌘
-  - ⌘→
-  - '@`'
+  - ⇧1!
+  - ⇧2"
+  - ⇧3#
+  - ⇧4$
+  - ⇧5%
   - 6&
   - 7'
   - 8(
   - 9)
   - '0'
-  - ←⌘^
-  - ←⌘⇧
-  - ⇧⌘→
-  - ⌃⌘→
+  - ⇧6&
+  - ⇧7'
+  - ⇧8(
+  - ⇧9)
   - :*
   - ''
   - ''
@@ -232,7 +232,7 @@ layers:
   - ''
   - ''
   - ''
-  - ''
+  - '@`'
   - '[{'
   - ']}'
   - \_
@@ -246,27 +246,26 @@ layers:
   - {type: held alternate}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  other:
-  - ᛒ1 ᛒ1x
-  - ᛒ2 ᛒ2x
-  - ᛒ3 ᛒ3x
-  - ᛒ4 ᛒ4x
-  - ᛒ5 ᛒ5x
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  ctrl1:
   - 🔊
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - ←⌘
+  - ⌘ ↓
+  - ↑ ⌘
+  - ⌘→
+  - ←⌘
+  - ⌘ ↓
+  - ↑ ⌘
+  - ⌘→
+  - 🔊
+  - 🔉
+  - ←⌘^
+  - ←⌘⇧
+  - ⇧⌘→
+  - ⌃⌘→
+  - ←⌘^
+  - ←⌘⇧
+  - ⇧⌘→
+  - ⌃⌘→
   - 🔉
   - ''
   - ''
@@ -277,131 +276,50 @@ layers:
   - ''
   - ''
   - ''
+  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
+  - {type: held alternate}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  mouse0:
+  ctrl2:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - {t: BT, h: '4'}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - BT CLR
+  - {t: qwerty, h: toggle}
+  - {t: dvorak, h: toggle}
+  - {t: colemak, h: toggle}
+  - {t: eucalyn, h: toggle}
   - ''
   - ''
   - ''
   - ''
   - ''
   - ''
-  - {t: mouse2, h: toggle}
-  - '&mmv MOVE_UP'
-  - {t: mouse1, h: toggle}
   - ''
   - ''
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - '&mmv MOVE_LEFT'
-  - '&mmv MOVE_DOWN'
-  - '&mmv MOVE_RIGHT'
-  - Mouse Left
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Mouse Right
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  mouse1:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {t: mouse0, h: toggle}
-  - '&mmv MOVE_UP'
-  - {t: mouse2, h: toggle}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - '&mmv MOVE_LEFT'
-  - '&mmv MOVE_DOWN'
-  - '&mmv MOVE_RIGHT'
-  - Mouse Left
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Mouse Right
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  mouse2:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {t: mouse1, h: toggle}
-  - '&mmv MOVE_UP'
-  - {t: mouse0, h: toggle}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - '&mmv MOVE_LEFT'
-  - '&mmv MOVE_DOWN'
-  - '&mmv MOVE_RIGHT'
-  - Mouse Left
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Mouse Right
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}

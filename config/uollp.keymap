@@ -38,6 +38,11 @@
 &mt { flavor = "hold-preferred"; quick-tap-ms = <300>; };
 
 / {
+
+	chosen {
+		zmk,physical-layout = &layout4x5x2;
+	};
+
 	behaviors {
 		
 		MACRO(mkp_2mb1, <&macro_tap &mkp MB1 &mkp MB1>);
@@ -60,7 +65,7 @@
 				&kp Q	&kp W				&kp E			&kp R			&kp T			&kp Y				&kp U			&kp I				&kp O	&kp P
 				&kp A	&kp S				&kp D			&kp F			&kp G			&kp H				&kp J			&kp K				&kp L	&kp SEMI
 				&kp Z	&kp X				&kp C			&kp V			&kp B			&kp N				&kp M			&kp COMMA			&kp DOT	&kp SLASH
-				&none	&lt CTRL2 C_MUTE	&lt NUMB TAB	&lt FUNC SPACE	&lt CTRL1 GRAVE	&lt NUMB RS(TAB)	&lt FUNC ENTER	&lt NUMB RS(TAB)	&none	&none
+				&none	&lt CTRL2 C_MUTE	&lt NUMB TAB	&lt FUNC SPACE	&lt CTRL1 GRAVE	&lt CTRL1 RS(TAB)	&lt FUNC ENTER	&lt NUMB RS(TAB)	&none	&none
 			>;
 		};
 		dvorak {
